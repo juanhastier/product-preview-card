@@ -1,0 +1,151 @@
+/* =========================
+   Fonts
+   ========================= */
+@font-face {
+  font-family: "Montserrat";
+  src: url("./fonts/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+}
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("./fonts/Fraunces/Fraunces-VariableFont_SOFT\,WONK\,opsz\,wght.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+}
+
+/* =========================
+   Reset
+   ========================= */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   Base
+   ========================= */
+html {
+  font-size: 14px;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(30, 38%, 92%);
+}
+
+/* Tipografy */
+p,
+strong,
+span:not(.offert) {
+  font-family: "Montserrat";
+  font-weight: 500;
+}
+
+strong {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  display: block;
+  color: hsl(228, 12%, 48%);
+}
+
+p {
+  line-height: 1.5;
+  color: hsl(228, 12%, 48%);
+}
+
+h1,
+.offert {
+  font-family: "Fraunces";
+  font-size: xx-large;
+  font-weight: 700;
+}
+
+h1 {
+  color: hsl(158, 42%, 18%);
+}
+
+.offert {
+  color: hsl(158, 36%, 37%);
+}
+
+span:not(.offert) {
+  color: hsl(228, 12%, 48%);
+  text-decoration: line-through;
+}
+
+/* =========================
+   Layout tarjeta
+   ========================= */
+article {
+  display: flex;
+  flex-direction: column;
+  width: 360px;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: hsl(0, 0%, 100%);
+}
+
+picture img {
+  display: block;
+  max-width: 100%;
+}
+
+.content {
+  padding: 35px;
+}
+
+.content > *:not(:last-child) {
+  margin-bottom: 20px;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* =========================
+   Button
+   ========================= */
+button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  font-family: "Montserrat";
+  font-weight: 700;
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(158, 36%, 37%);
+  transition: background-color 0.3s ease-out;
+}
+
+button:hover {
+  background-color: hsl(158, 42%, 18%);
+}
+
+/* =========================
+   Responsive
+   ========================= */
+@media screen and (min-width: 768px) {
+  article {
+    width: 608px;
+    flex-direction: row;
+  }
+
+  picture,
+  .content {
+    width: 50%;
+  }
+}
