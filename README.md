@@ -32,8 +32,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [https://github.com/juanhastier/recipe-page](https://github.com/juanhastier/product-preview-card)
-- Live Site URL: [https://juanhastier.github.io/recipe-page](https://juanhastier.github.io/product-preview-card)
+- Solution URL: [https://github.com/juanhastier/product-preview-card](https://github.com/juanhastier/product-preview-card)
+- Live Site URL: [https://juanhastier.github.io/product-preview-card](https://juanhastier.github.io/product-preview-card)
 
 ## My process
 
